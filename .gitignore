@@ -1,0 +1,103 @@
+# ========================
+# Dependencias
+# ========================
+node_modules/
+frontend/node_modules/
+
+# ========================
+# Build / Dist (artefactos generados)
+# ========================
+frontend/dist/
+backend/dist/
+build/
+*.exe
+*.exe.blockmap
+*.blockmap
+builder-debug.yml
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.whl
+dist/
+build/
+*.spec
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+.env/
+
+# ========================
+# Base de datos local
+# ========================
+*.db
+*.sqlite
+*.sqlite3
+
+# ========================
+# Archivos de runtime / temporales
+# ========================
+backend/.install_date
+uploads/
+backend/uploads/
+pdfs/
+backend/pdfs/
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+*~
+
+# ========================
+# Sistema Operativo
+# ========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ========================
+# Planificación interna / docs internos (no subir)
+# ========================
+Implementation_Plan.txt
+Plan.txt
+Documentacion_Aplicacion.txt
+Informacion cliente.txt
+
+# ========================
+# Miscelánea
+# ========================
+*.local
+.env
+.env.local
+.env.*.local
