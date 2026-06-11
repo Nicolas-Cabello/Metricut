@@ -2,6 +2,12 @@
 
 Aplicación de escritorio para la **generación de presupuestos de mecanizado CNC**. Permite calcular costes de fabricación a partir de las dimensiones de una pieza, el material seleccionado y la máquina a utilizar, generando presupuestos en PDF de forma automática.
 
+## 📥 Descarga
+
+> **[⬇️ Descargar instalador de MetriCut](https://drive.google.com/file/d/1TG8ChzQCM1zl0ZTSJszB-99iaxEURPwe/view?usp=sharing)**
+>
+> Descarga el instalador de la aplicación de escritorio para Windows.
+
 ## Características
 
 - 📐 **Cálculo de presupuestos** — Estimación detallada de tiempos de mecanizado, costes de material, herramienta y margen de beneficio.
